@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ly.mishhakki.game",
+      "sha256_cert_fingerprints": [
+        "E9:33:64:B7:07:20:C3:B2:16:E1:D6:04:FF:3A:6E:F4:F6:5A:85:23:8F:8B:EA:53:EF:A6:F3:E2:54:1F:BC:92"
+      ]
+    }
+  }
+]
